@@ -96,6 +96,14 @@ config = {
         "VIDEO_IMAGE_UPLOAD_ENABLED": True,
         "IN_CONTEXT_DISCUSSION_ENABLED_DEFAULT": None,
         "ORGANIZATIONS_AUTOCREATE": True,
+        "CMS_EXPLICIT_QUEUES": {
+            "lms.djangoapps.grades.tasks.compute_all_grades_for_course": {
+                "queue": "edx.lms.core.default",
+            },
+            "lms.djangoapps.grades.tasks.recalculate_course_and_subsection_grades_for_user": {
+                "queue": "edx.lms.core.default",
+            },
+        },
         #
         # openedx-common-settings
         #
@@ -205,6 +213,7 @@ config = {
         "MFE_PROGRESS_MILESTONES": True,
         "MFE_PROGRESS_MILESTONES_STREAK_CELEBRATION": True,
         "MFE_COURSEWARE_SEARCH": True,
+        "LMS_EXPLICIT_QUEUES": {},
     }
 }
 

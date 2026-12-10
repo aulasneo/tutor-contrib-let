@@ -204,6 +204,23 @@ CERTIFICATE_TWITTER_TEXT
 
 Text to show in Facebook.
 
+CMS_EXPLICIT_QUEUES
+---------------------------------------------------
+
+Dict to update the CMS explicit queues. The new default value fixes a problem that causes 
+regrade events in CMS mistakenly go to a CMS queue instead of an LMS one.
+
+.. code-block::
+
+    {
+        "lms.djangoapps.grades.tasks.compute_all_grades_for_course": {
+            "queue": "edx.lms.core.default",
+        },
+        "lms.djangoapps.grades.tasks.recalculate_course_and_subsection_grades_for_user": {
+            "queue": "edx.lms.core.default",
+        },
+    }
+
 COURSES_INVITE_ONLY
 ---------------------------------------------------
 

@@ -1,0 +1,2 @@
+# Enqueue grading tasks to the LMS instead of the default CMS queue.
+EXPLICIT_QUEUES.update({{ LET_CMS_EXPLICIT_QUEUES }})
