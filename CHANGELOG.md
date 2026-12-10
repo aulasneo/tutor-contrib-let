@@ -1,5 +1,9 @@
 # Change log
 
+## Unreleased
+
+- feat: Enqueue grading tasks to the LMS instead of the default CMS queue.
+
 ## Version 22.1.0 (2026-11-07)
 
 - Support YOUTUBE_API_KEY setting
