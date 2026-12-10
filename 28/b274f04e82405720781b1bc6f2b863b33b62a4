@@ -1,0 +1,34 @@
+tutorlet/patches/openedx-cms-production-settings
+  s_3933249a6cc081::t_7ee3627471e0eb 1-2
+tutorlet/patches/openedx-cms-common-settings
+  h_67430f944e00e2 1,9
+tutorlet/patches/openedx-lms-production-settings
+  s_3933249a6cc081::t_7e58109ca2ef59 3
+CHANGELOG.md
+  h_67430f944e00e2 3-6
+tutorlet/plugin.py
+  h_67430f944e00e2 99-106,216
+README.rst
+  h_67430f944e00e2 207-223
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "28b274f04e82405720781b1bc6f2b863b33b62a4",
+  "prompts": {},
+  "humans": {
+    "h_67430f944e00e2": {
+      "author": "Andrés González <andres@aulasneo.com>"
+    }
+  },
+  "sessions": {
+    "s_3933249a6cc081": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b652-c79f-7550-9358-850f2b44d0f6",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": null
+    }
+  }
+}
