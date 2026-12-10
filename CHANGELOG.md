@@ -1,6 +1,6 @@
 # Change log
 
-## Unreleased
+## Version 22.2.0 (2026-12-10)
 
 - feat: Enqueue grading tasks to the LMS instead of the default CMS queue.
 
